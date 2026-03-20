@@ -34,7 +34,7 @@
 
 ---
 
-### 🎯 Master Prompt Inicial
+### Master Prompt Inicial
 
 Este fue el prompt rector enviado a Cursor al inicio del proyecto para establecer toda la arquitectura y visión:
 
@@ -313,77 +313,6 @@ Refina el diseño general de la aplicación:
 
 ## 3. Capturas de Pantalla del Proceso
 
-> 📸 **Instrucción:** Agrega tus capturas de pantalla reales aquí. Las secciones marcadas con `[SCREENSHOT]` deben reemplazarse con imágenes reales tomadas mientras la aplicación corre en `http://localhost:5173`.
-
----
-
-### Captura 1 — Estado inicial (sin datos)
-
-`[SCREENSHOT: Pantalla completa de la app con el mensaje de bienvenida del asistente y los 4 prompts de ejemplo visibles. El panel derecho muestra el estado vacío con el ícono 🌱]`
-
-**Descripción:** Vista inicial de EcoTrack AI. El asistente da la bienvenida con instrucciones claras. Los prompts de ejemplo invitan al usuario a interactuar sin necesidad de saber qué escribir.
-
----
-
-### Captura 2 — Usuario escribe un mensaje
-
-`[SCREENSHOT: El textarea de input con el texto: "Hoy usamos 5 camionetas de reparto y gastamos 200 kWh de electricidad"]`
-
-**Descripción:** Interfaz de entrada de texto. El usuario describe sus actividades en lenguaje completamente natural, sin formularios ni campos predefinidos.
-
----
-
-### Captura 3 — Indicador de análisis IA
-
-`[SCREENSHOT: El indicador de "escritura" con los 3 puntos pulsantes visible en la conversación, mientras el panel derecho todavía muestra el estado vacío]`
-
-**Descripción:** Durante el procesamiento (900-1500ms simulados), el asistente muestra un indicador de análisis que refuerza la sensación de que una IA está procesando la información.
-
----
-
-### Captura 4 — Resultados completos
-
-`[SCREENSHOT: Vista completa con el chat a la izquierda mostrando la respuesta del asistente en markdown con el desglose, y el panel derecho mostrando: la tarjeta de total CO₂e, la gráfica donut y el desglose por categorías]`
-
-**Descripción:** Resultado del análisis. La columna izquierda muestra la respuesta conversacional del asistente; la derecha presenta la visualización estructurada con gráfica y métricas.
-
----
-
-### Captura 5 — Tooltips de la gráfica
-
-`[SCREENSHOT: Cursor sobre uno de los sectores de la gráfica donut, mostrando el tooltip personalizado con el ícono de la categoría, nombre, kg CO₂e y porcentaje]`
-
-**Descripción:** La gráfica Recharts muestra tooltips personalizados al pasar el cursor sobre cada sector, ofreciendo detalle adicional de forma no intrusiva.
-
----
-
-### Captura 6 — Múltiples mensajes / conversación
-
-`[SCREENSHOT: El chat con 3-4 intercambios, mostrando diferentes consultas y el panel derecho actualizado con los últimos resultados]`
-
-**Descripción:** El chat mantiene el historial de la sesión. Cada nuevo mensaje actualiza el panel de resultados en tiempo real, permitiendo comparar diferentes escenarios de consumo.
-
----
-
-### Captura 7 — Tarjeta de recomendaciones
-
-`[SCREENSHOT: La tarjeta inferior del panel derecho con fondo verde oscuro (eco-700) mostrando las 3 recomendaciones contextuales]`
-
-**Descripción:** Las recomendaciones se generan dinámicamente basándose en las 3 categorías con mayor emisión. Son consejos accionables y específicos, no genéricos.
-
----
-
-### Captura 8 — Vista del código en Cursor
-
-`[SCREENSHOT: La interfaz de Cursor IDE mostrando uno de los archivos del proyecto (ej. textParser.js) con el chat de IA visible en el panel lateral]`
-
-**Descripción:** Evidencia del flujo de Vibe Coding: el código fue generado íntegramente por la IA de Cursor a partir de prompts en lenguaje natural. El desarrollador actúa como director, no como escritor de código.
-
----
-
-## 4. Resolución de Problemas con IA — Debugging
-
-Durante el desarrollo se presentaron **3 bugs reales**, todos diagnosticados y resueltos usando la IA sin escribir código manualmente.
 
 ---
 

@@ -19,18 +19,19 @@ export function WelcomeMessage() {
         🌿
       </div>
       <div className="max-w-[85%] bg-eco-50 border border-eco-200 rounded-2xl rounded-tl-sm px-4 py-3">
-        <ReactMarkdown
-          className="text-sm text-gray-700 prose prose-sm prose-eco max-w-none"
-          components={{
-            p: ({ children }) => <p className="mb-2 last:mb-0">{children}</p>,
-            ul: ({ children }) => <ul className="list-disc list-inside space-y-1 my-2">{children}</ul>,
-            li: ({ children }) => <li className="text-sm">{children}</li>,
-            strong: ({ children }) => <strong className="font-semibold text-eco-700">{children}</strong>,
-            em: ({ children }) => <em className="text-gray-500 not-italic text-xs">{children}</em>,
-          }}
-        >
-          {WELCOME_MESSAGE}
-        </ReactMarkdown>
+        <div className="text-sm text-gray-700 max-w-none">
+          <ReactMarkdown
+            components={{
+              p: ({ children }) => <p className="mb-2 last:mb-0">{children}</p>,
+              ul: ({ children }) => <ul className="list-disc list-inside space-y-1 my-2">{children}</ul>,
+              li: ({ children }) => <li className="text-sm">{children}</li>,
+              strong: ({ children }) => <strong className="font-semibold text-eco-700">{children}</strong>,
+              em: ({ children }) => <em className="text-gray-500 not-italic text-xs">{children}</em>,
+            }}
+          >
+            {WELCOME_MESSAGE}
+          </ReactMarkdown>
+        </div>
       </div>
     </div>
   );
@@ -56,17 +57,18 @@ export function AssistantMessage({ text }) {
         🌿
       </div>
       <div className="max-w-[85%] bg-white border border-eco-100 rounded-2xl rounded-tl-sm px-4 py-3 shadow-sm">
-        <ReactMarkdown
-          className="text-sm text-gray-700 prose prose-sm max-w-none"
-          components={{
-            p: ({ children }) => <p className="mb-2 last:mb-0">{children}</p>,
-            ul: ({ children }) => <ul className="list-disc list-inside space-y-1 my-2">{children}</ul>,
-            li: ({ children }) => <li className="text-sm">{children}</li>,
-            strong: ({ children }) => <strong className="font-semibold text-eco-700">{children}</strong>,
-          }}
-        >
-          {text}
-        </ReactMarkdown>
+        <div className="text-sm text-gray-700 max-w-none">
+          <ReactMarkdown
+            components={{
+              p: ({ children }) => <p className="mb-2 last:mb-0">{children}</p>,
+              ul: ({ children }) => <ul className="list-disc list-inside space-y-1 my-2">{children}</ul>,
+              li: ({ children }) => <li className="text-sm">{children}</li>,
+              strong: ({ children }) => <strong className="font-semibold text-eco-700">{children}</strong>,
+            }}
+          >
+            {text}
+          </ReactMarkdown>
+        </div>
       </div>
     </div>
   );
